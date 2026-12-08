@@ -1,0 +1,51 @@
+/* Bootstrap 5 */
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+/* CSS Standar — CodeBugs Student Edition */
+:root {
+    --cb-sidebar-width: 240px;
+    --cb-bg-body: #f8f9fa;
+    --cb-border-color: #dee2e6;
+}
+
+body {
+    background-color: var(--cb-bg-body);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.cb-wrapper {
+    display: flex;
+    flex: 1;
+    min-height: 0;
+}
+
+.cb-sidebar {
+    width: var(--cb-sidebar-width);
+    background-color: #ffffff;
+    border-right: 1px solid var(--cb-border-color);
+    flex-shrink: 0;
+}
+
+.cb-main {
+    flex: 1;
+    min-width: 0;
+}
+
+@media (max-width: 991.98px) {
+    .cb-sidebar {
+        display: none;
+    }
+
+    .cb-sidebar.is-open {
+        display: block;
+        width: 100%;
+        border-right: 0;
+        border-bottom: 1px solid var(--cb-border-color);
+    }
+
+    .cb-wrapper {
+        flex-direction: column;
+    }
+}

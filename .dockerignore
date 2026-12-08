@@ -1,0 +1,11 @@
+.git
+.env
+.phpunit.cache
+.phpunit.result.cache
+memory
+node_modules
+playwright-report
+public/hot
+storage/*.key
+test-results
+vendor
